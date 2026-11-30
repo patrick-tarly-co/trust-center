@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
   "fedRampPackageId": "FR2628650874",
-  "generatedAt": "2026-11-29T14:30:50.524423Z",
+  "generatedAt": "2026-11-30T15:12:15.691807Z",
   "historyWindowDays": 180,
   "workspaceRetentionDays": 365,
   "querySucceeded": true,
   "loggingOperational": true,
   "loggingFreshWithinHours": 48,
   "loggingFresh": true,
-  "latestAccessAt": "2026-11-29T14:29:59Z",
+  "latestAccessAt": "2026-11-30T15:11:20Z",
   "allCertificationDataChannelsLogged": true,
   "githubTrafficCaptureVerified": true,
   "githubTrafficCapture": {
     "expectedRepository": "patrick-tarly-co/trust-center",
     "maxAgeHours": 48,
     "repository": "patrick-tarly-co/trust-center",
-    "collectedAt": "2026-11-29T14:25:51.614960Z",
+    "collectedAt": "2026-11-30T14:58:24.255885Z",
     "trafficDataAvailable": true,
-    "ageHours": 0.08,
+    "ageHours": 0.23,
     "endpointStatus": {
       "traffic/views": 200,
       "traffic/clones": 200,
       "traffic/popular/paths": 200
     },
     "summary": {
-      "viewCount": 53,
-      "viewUniques": 7,
-      "cloneCount": 1160,
-      "cloneUniques": 317
+      "viewCount": 50,
+      "viewUniques": 6,
+      "cloneCount": 1097,
+      "cloneUniques": 309
     }
   },
   "publicChannelLoggingCoverage": [
@@ -59,8 +59,8 @@
   "denialNotificationControlImplemented": true,
   "denialNotificationControlExercised": false,
   "summary": {
-    "requestCount": 46801,
-    "daysWithRequests": 117,
+    "requestCount": 47000,
+    "daysWithRequests": 118,
     "activeAgencyAccessors": 0,
     "approvedAgencyRequests": 18,
     "deniedAgencyRequests": 0,
@@ -766,9 +766,15 @@
     },
     {
       "date": "2026-11-29",
-      "requestCount": 162,
-      "uniqueClientAddresses": 33,
-      "lastRequestAt": "2026-11-29T14:29:59Z"
+      "requestCount": 188,
+      "uniqueClientAddresses": 34,
+      "lastRequestAt": "2026-11-29T19:23:50Z"
+    },
+    {
+      "date": "2026-11-30",
+      "requestCount": 173,
+      "uniqueClientAddresses": 44,
+      "lastRequestAt": "2026-11-30T15:11:20Z"
     }
   ],
   "agencyAccessors": [],
