@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
   "fedRampPackageId": "FR2628650874",
-  "generatedAt": "2026-12-01T23:50:39.152321Z",
+  "generatedAt": "2026-12-02T13:22:24.601887Z",
   "historyWindowDays": 180,
   "workspaceRetentionDays": 365,
   "querySucceeded": true,
   "loggingOperational": true,
   "loggingFreshWithinHours": 48,
   "loggingFresh": true,
-  "latestAccessAt": "2026-12-01T23:49:49Z",
+  "latestAccessAt": "2026-12-02T13:21:33Z",
   "allCertificationDataChannelsLogged": true,
   "githubTrafficCaptureVerified": true,
   "githubTrafficCapture": {
     "expectedRepository": "patrick-tarly-co/trust-center",
     "maxAgeHours": 48,
     "repository": "patrick-tarly-co/trust-center",
-    "collectedAt": "2026-12-01T23:45:41.071110Z",
+    "collectedAt": "2026-12-02T13:17:17.983853Z",
     "trafficDataAvailable": true,
-    "ageHours": 0.08,
+    "ageHours": 0.09,
     "endpointStatus": {
       "traffic/views": 200,
       "traffic/clones": 200,
       "traffic/popular/paths": 200
     },
     "summary": {
-      "viewCount": 22,
-      "viewUniques": 4,
-      "cloneCount": 1046,
-      "cloneUniques": 310
+      "viewCount": 23,
+      "viewUniques": 5,
+      "cloneCount": 1011,
+      "cloneUniques": 298
     }
   },
   "publicChannelLoggingCoverage": [
@@ -59,8 +59,8 @@
   "denialNotificationControlImplemented": true,
   "denialNotificationControlExercised": false,
   "summary": {
-    "requestCount": 47843,
-    "daysWithRequests": 119,
+    "requestCount": 47955,
+    "daysWithRequests": 120,
     "activeAgencyAccessors": 0,
     "approvedAgencyRequests": 18,
     "deniedAgencyRequests": 0,
@@ -778,9 +778,15 @@
     },
     {
       "date": "2026-12-01",
-      "requestCount": 696,
+      "requestCount": 725,
       "uniqueClientAddresses": 34,
-      "lastRequestAt": "2026-12-01T23:49:49Z"
+      "lastRequestAt": "2026-12-01T23:50:41Z"
+    },
+    {
+      "date": "2026-12-02",
+      "requestCount": 83,
+      "uniqueClientAddresses": 15,
+      "lastRequestAt": "2026-12-02T13:21:33Z"
     }
   ],
   "agencyAccessors": [],
