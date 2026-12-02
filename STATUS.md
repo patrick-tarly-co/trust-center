@@ -4,7 +4,7 @@ FedRAMP package ID: **FR2628650874**
 
 Current status: **Operational**
 
-Last checked: 2026-12-01T23:49:46.424307Z
+Last checked: 2026-12-02T13:21:30.377254Z
 
 This page is generated outside the production request path and retained in the independently hosted public trust-center repository.
 
@@ -12,8 +12,8 @@ This page is generated outside the production request path and retained in the i
 
 | Service | Status | HTTP | Latency |
 | --- | --- | ---: | ---: |
-| cowork-trust | Operational | 200 | 109 ms |
-| cowork-web | Operational | 200 | 223 ms |
+| cowork-trust | Operational | 200 | 85 ms |
+| cowork-web | Operational | 200 | 251 ms |
 
 ## 30-day history
 
@@ -21,6 +21,7 @@ Observed 30 of 30 required daily status points. Full-history requirement met: **
 
 | Date | Status |
 | --- | --- |
+| 2026-12-02 | Operational |
 | 2026-12-01 | Operational |
 | 2026-11-30 | Operational |
 | 2026-11-29 | Operational |
@@ -50,7 +51,6 @@ Observed 30 of 30 required daily status points. Full-history requirement met: **
 | 2026-11-05 | Operational |
 | 2026-11-04 | Operational |
 | 2026-11-03 | Operational |
-| 2026-11-02 | Operational |
 
 Scheduled daily probes, with additional run-triggered observations. Each daily row is the latest retained point observation, not a claim of uninterrupted availability. Incidents include retained failed probes and documented outages between probes; approximate incident times are labelled with their evidence source.
 
