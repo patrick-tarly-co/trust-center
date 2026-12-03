@@ -2,7 +2,7 @@
 
 FedRAMP package ID: **FR2628650874**
 
-Generated: 2026-12-02T14:37:51.652761Z
+Generated: 2026-12-03T13:22:02.460448Z
 
 Access logging operational: **True**
 
@@ -16,9 +16,9 @@ Uninterrupted necessary-party sharing verified: **True**
 
 Workspace retention: 365 days
 
-Trust Center requests in the 180-day window: 48013
+Trust Center requests in the 180-day window: 48300
 
-Days with requests: 120
+Days with requests: 121
 
 Active recorded agency accessors: 0
 
@@ -147,4 +147,5 @@ This desensitized summary contains no client addresses, credentials, or user ide
 | 2026-11-29 | 188 | 34 |
 | 2026-11-30 | 320 | 49 |
 | 2026-12-01 | 725 | 34 |
-| 2026-12-02 | 141 | 16 |
+| 2026-12-02 | 300 | 45 |
+| 2026-12-03 | 128 | 35 |
