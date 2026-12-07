@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "fedRampPackageId": "FR2628650874",
-  "generatedAt": "2026-12-04T14:33:14.708294Z",
+  "generatedAt": "2026-12-07T04:27:41.080612Z",
   "historyWindowDays": 180,
   "workspaceRetentionDays": 365,
   "querySucceeded": true,
   "loggingOperational": true,
   "loggingFreshWithinHours": 48,
   "loggingFresh": true,
-  "latestAccessAt": "2026-12-04T14:32:29Z",
+  "latestAccessAt": "2026-12-07T04:26:53Z",
   "allCertificationDataChannelsLogged": true,
   "githubTrafficCaptureVerified": true,
   "githubTrafficCapture": {
     "expectedRepository": "patrick-tarly-co/trust-center",
     "maxAgeHours": 48,
     "repository": "patrick-tarly-co/trust-center",
-    "collectedAt": "2026-12-04T14:28:13.548763Z",
+    "collectedAt": "2026-12-07T04:22:45.588738Z",
     "trafficDataAvailable": true,
     "ageHours": 0.08,
     "endpointStatus": {
@@ -24,10 +24,10 @@
       "traffic/popular/paths": 200
     },
     "summary": {
-      "viewCount": 22,
+      "viewCount": 19,
       "viewUniques": 4,
-      "cloneCount": 895,
-      "cloneUniques": 300
+      "cloneCount": 791,
+      "cloneUniques": 260
     }
   },
   "publicChannelLoggingCoverage": [
@@ -59,8 +59,8 @@
   "denialNotificationControlImplemented": true,
   "denialNotificationControlExercised": false,
   "summary": {
-    "requestCount": 48793,
-    "daysWithRequests": 122,
+    "requestCount": 49822,
+    "daysWithRequests": 125,
     "activeAgencyAccessors": 0,
     "approvedAgencyRequests": 18,
     "deniedAgencyRequests": 0,
@@ -796,9 +796,27 @@
     },
     {
       "date": "2026-12-04",
-      "requestCount": 169,
-      "uniqueClientAddresses": 16,
-      "lastRequestAt": "2026-12-04T14:32:29Z"
+      "requestCount": 377,
+      "uniqueClientAddresses": 25,
+      "lastRequestAt": "2026-12-04T22:39:19Z"
+    },
+    {
+      "date": "2026-12-05",
+      "requestCount": 99,
+      "uniqueClientAddresses": 31,
+      "lastRequestAt": "2026-12-05T23:43:52Z"
+    },
+    {
+      "date": "2026-12-06",
+      "requestCount": 151,
+      "uniqueClientAddresses": 47,
+      "lastRequestAt": "2026-12-06T23:11:23Z"
+    },
+    {
+      "date": "2026-12-07",
+      "requestCount": 571,
+      "uniqueClientAddresses": 12,
+      "lastRequestAt": "2026-12-07T04:26:53Z"
     }
   ],
   "agencyAccessors": [],
