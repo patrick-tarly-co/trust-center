@@ -4,7 +4,7 @@ FedRAMP package ID: **FR2628650874**
 
 Current status: **Operational**
 
-Last checked: 2026-12-11T01:55:38.593643Z
+Last checked: 2026-12-11T02:23:27.432602Z
 
 This page is generated outside the production request path and retained in the independently hosted public trust-center repository.
 
@@ -12,8 +12,8 @@ This page is generated outside the production request path and retained in the i
 
 | Service | Status | HTTP | Latency |
 | --- | --- | ---: | ---: |
-| cowork-trust | Operational | 200 | 74 ms |
-| cowork-web | Operational | 200 | 211 ms |
+| cowork-trust | Operational | 200 | 47 ms |
+| cowork-web | Operational | 200 | 245 ms |
 
 ## 30-day history
 
