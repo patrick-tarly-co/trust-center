@@ -8,7 +8,7 @@
     "version": "2026.10.13.01",
     "source": "https://github.com/FedRAMP/rules"
   },
-  "generated-at": "2026-12-17T17:13:31.261867+00:00",
+  "generated-at": "2026-12-17T18:03:13.526785+00:00",
   "summary": {
     "drifted": 0,
     "false": 0,
@@ -31,7 +31,7 @@
         "total": 15,
         "passing": 15
       },
-      "evidence-manifest-sha256": "8e97c8fc6f07d19a46196e8519306182dcd9a6307cfb6ae6c710de00e481006d",
+      "evidence-manifest-sha256": "762b3a286571690a701f6a9398186f97aa4e930b72a9432a52229e6fb747e300",
       "training-review": {
         "status": "Complete",
         "reviewed-on": "2026-11-04",
@@ -50,7 +50,7 @@
         "total": 9,
         "passing": 9
       },
-      "evidence-manifest-sha256": "f923790311d7275dc5a51a1e915e8e04ce5269f91599565baffe0040e64dd126"
+      "evidence-manifest-sha256": "f4837c1c71e80e9a43f62572517d4538efb655ec6d748f7905506f575f306ae0"
     },
     {
       "id": "KSI-CMT-RMV",
@@ -64,7 +64,7 @@
         "total": 4,
         "passing": 4
       },
-      "evidence-manifest-sha256": "2450e7f1e4c0780b1c9e8dfdb9ff88425059a4dd3f5e93191938fd2adf8b1bb7"
+      "evidence-manifest-sha256": "9ba64f320313b07bb04db175f7826d609b4b093fc41f0aa2fa96c8fcf43a32f3"
     },
     {
       "id": "KSI-CMT-RVP",
@@ -78,7 +78,7 @@
         "total": 4,
         "passing": 4
       },
-      "evidence-manifest-sha256": "ceb61ade68231e01eb0ff79ccda6b8963530f03c8fd89504f8f4956e218bfc6d"
+      "evidence-manifest-sha256": "87bab359478224be4542c971c62a79d2fafe52726980c0f302aec85e946323ca"
     },
     {
       "id": "KSI-CMT-VTD",
@@ -92,7 +92,7 @@
         "total": 3,
         "passing": 3
       },
-      "evidence-manifest-sha256": "90bed1634949c99b69a7fd500d0da7b484c113c17a940fb2e03b4d88802fce07"
+      "evidence-manifest-sha256": "198011c17de58df36b6a1551e8e1a58766891eda9408ba20057b2d4886382840"
     },
     {
       "id": "KSI-CNA-DFP",
@@ -106,7 +106,7 @@
         "total": 7,
         "passing": 7
       },
-      "evidence-manifest-sha256": "713e1235717c577441fb7a4f60d5076490bc249a39ad96d0def8d1172a15e9ed"
+      "evidence-manifest-sha256": "785fc95f39dddcff2e5b0de1d767b95ff76ae0582c0a69590bce97df457e92b8"
     },
     {
       "id": "KSI-CNA-EIS",
@@ -120,7 +120,7 @@
         "total": 7,
         "passing": 7
       },
-      "evidence-manifest-sha256": "1ed1a359f0767c0ba503bbf3b41b80ec861f493422d171b31ef5ac86a1a29cb1"
+      "evidence-manifest-sha256": "c6cccfb665470ac5d36400daeb781fddc566795181a5fff2db6a2e8992416506"
     },
     {
       "id": "KSI-CNA-IBP",
@@ -134,7 +134,7 @@
         "total": 7,
         "passing": 7
       },
-      "evidence-manifest-sha256": "eb872d2a88ec72175f40c42dd24db8a2b790a70e25ad4fe57c40367eea9abf39"
+      "evidence-manifest-sha256": "136733d75921e91c110626405bdc61d549b32ddbe6279ce270901c723495a8f1"
     },
     {
       "id": "KSI-CNA-MAT",
@@ -148,7 +148,7 @@
         "total": 11,
         "passing": 11
       },
-      "evidence-manifest-sha256": "b4a02d9839047afe49736276636c13110de257f28a81632182a62d276ef3aa09"
+      "evidence-manifest-sha256": "d310a68151074725ffee4b1e441502303e7f1a511a74e5fe76c6d330fa55a3c5"
     },
     {
       "id": "KSI-CNA-OFA",
@@ -162,7 +162,7 @@
         "total": 12,
         "passing": 12
       },
-      "evidence-manifest-sha256": "d6532cfb702ec947f207be1f50a922f9ed7c1b60cb65d582a75cc032d26144c3"
+      "evidence-manifest-sha256": "6aa587a70189af11b082623993c1c3a553b9c4130ba011dd44518dac4ab0aa6e"
     },
     {
       "id": "KSI-CNA-RNT",
@@ -176,7 +176,7 @@
         "total": 7,
         "passing": 7
       },
-      "evidence-manifest-sha256": "eb07131e5ceef8f702ad904f121ab382155d9b0e110470d3ba2e497fdca64b1d"
+      "evidence-manifest-sha256": "7720648f00b37433bf517ea25b8d7b761851bf971d1590c75a810bf1f96c2461"
     },
     {
       "id": "KSI-CNA-RVP",
@@ -190,7 +190,7 @@
         "total": 7,
         "passing": 7
       },
-      "evidence-manifest-sha256": "72373fe437e0b6ef7bb3749ce96d8292e405ddc3077cd607b13c8ad98a7a0c43"
+      "evidence-manifest-sha256": "403b5d1dff4ac4afea55e7cd4e04119d1b7fd41982c13ea9b0aab679476eec96"
     },
     {
       "id": "KSI-CNA-ULN",
@@ -204,7 +204,7 @@
         "total": 2,
         "passing": 2
       },
-      "evidence-manifest-sha256": "ef2fed80142f24d66b795384ba22ae341a162addff8ba8dde89da436ca95faf5"
+      "evidence-manifest-sha256": "524d356c9fef0f53243ccbff3dcd9b1b099a435ace5ee6e8b38ae3331acf8931"
     },
     {
       "id": "KSI-IAM-AAM",
@@ -218,7 +218,7 @@
         "total": 8,
         "passing": 8
       },
-      "evidence-manifest-sha256": "52dfb86874aa00ca4c1d3b63f8c8147a7f994066d518924c90da6cf1dda313a7"
+      "evidence-manifest-sha256": "214fe2f866429a80f4c7dea5285eb8a12b6d368217943584918f75a72500d767"
     },
     {
       "id": "KSI-IAM-APM",
@@ -232,7 +232,7 @@
         "total": 4,
         "passing": 4
       },
-      "evidence-manifest-sha256": "09f993ec9826d720086858cf4c6bfd0e3b2465f6be6ebf96b9add15c0ef0dc47"
+      "evidence-manifest-sha256": "9d78db6280d2c8ef48658bbb09da5dcb008cc9234184ca0a3821bf554de29d0a"
     },
     {
       "id": "KSI-IAM-ELP",
@@ -246,7 +246,7 @@
         "total": 5,
         "passing": 5
       },
-      "evidence-manifest-sha256": "56f1ab9855c709fe7aaf4a72aae80e8a2fc8c34b320558417770138d55d1c285"
+      "evidence-manifest-sha256": "0356f0b5669ffec2f397d558bbd6920ae9e04f6e88cfa2d2fb8ce053a259e56a"
     },
     {
       "id": "KSI-IAM-JIT",
@@ -260,7 +260,7 @@
         "total": 7,
         "passing": 7
       },
-      "evidence-manifest-sha256": "eaffe583c7522f33d3525812afc0c8697a73ec64b2712131ffc04d9b929a1a5e"
+      "evidence-manifest-sha256": "5c838d6eb30a07ad22c9bf784eb9b511babc68ba0fcbebe83f4ecfe50dc746f6"
     },
     {
       "id": "KSI-IAM-SNU",
@@ -274,7 +274,7 @@
         "total": 6,
         "passing": 6
       },
-      "evidence-manifest-sha256": "45d44f6102f6094f89c6d4208be434e15776fd47d6320094dc62369e331a97c0"
+      "evidence-manifest-sha256": "49c4e576ac864787b46c2c74bb85c98a42968a4ad9413977b5c8d4fbc4800431"
     },
     {
       "id": "KSI-IAM-SUS",
@@ -288,7 +288,7 @@
         "total": 4,
         "passing": 4
       },
-      "evidence-manifest-sha256": "72896871b42b685654eea3fb15079c95800e7e0efc571fc0ff993c4966ed8e47"
+      "evidence-manifest-sha256": "5a3252c595a7063039e7e8c4c0911997f2536c56455f785612cf5e7afa858d7f"
     },
     {
       "id": "KSI-INR-AAR",
@@ -302,7 +302,7 @@
         "total": 13,
         "passing": 13
       },
-      "evidence-manifest-sha256": "9c1fea7a423487b92f80a10c292768831778468e10bbc21fc54b0bfcca39bc63"
+      "evidence-manifest-sha256": "9fe18201d7c1ac43f24ac6d3be0354084d733ebb62a33a5984e1913c66986a84"
     },
     {
       "id": "KSI-INR-RIR",
@@ -316,7 +316,7 @@
         "total": 9,
         "passing": 9
       },
-      "evidence-manifest-sha256": "00cef25dce0b285d29a3cd8d830147127915765d31141eedbc9ea6fe5df2a66e"
+      "evidence-manifest-sha256": "c7d6edd60653a08971b01cf259036d444cf53cf120d31e85867e9195f9e3de00"
     },
     {
       "id": "KSI-INR-RPI",
@@ -330,7 +330,7 @@
         "total": 7,
         "passing": 7
       },
-      "evidence-manifest-sha256": "80a6addb47fe26b8702c9615228dd443f937e1e3c287eae1425d7ecf6e94f090"
+      "evidence-manifest-sha256": "8b5b03b08e1da35f99d9e12354a56cf41e0494ed0535c007962bed0600f6aa7b"
     },
     {
       "id": "KSI-MLA-ALA",
@@ -344,7 +344,7 @@
         "total": 10,
         "passing": 10
       },
-      "evidence-manifest-sha256": "942a356a123d5d2294437ad04c1949c33303b0cfa3b86913a438444c7d15fa3b"
+      "evidence-manifest-sha256": "20053942ffdad4a31272a2df1d17415d926a29487fcfbda48fc398ffd0bf6f7f"
     },
     {
       "id": "KSI-MLA-EVC",
@@ -358,7 +358,7 @@
         "total": 6,
         "passing": 6
       },
-      "evidence-manifest-sha256": "f41537cc3cbc2f799ee8a1b6b3466d8b1661f912e149b12fa79d07be2765d3a7"
+      "evidence-manifest-sha256": "f6b0295857071d625c1d23db1e4bcb7b197a84a8916bfcfc01e3b4fe6254d666"
     },
     {
       "id": "KSI-MLA-LET",
@@ -372,7 +372,7 @@
         "total": 3,
         "passing": 3
       },
-      "evidence-manifest-sha256": "483e3de21083dfdabe72b7f0c07911809740abcad72f4ff926be5c1a06eafb43"
+      "evidence-manifest-sha256": "86008df8ac1c4579f4fd7c4a281b1a7ef3b74a86797279bc89764ff73a60ff84"
     },
     {
       "id": "KSI-MLA-OSM",
@@ -386,7 +386,7 @@
         "total": 16,
         "passing": 16
       },
-      "evidence-manifest-sha256": "165b3d0884ecd4ead04ccfe8be26bec4c07015bf4286c4e75a961745f30bd81f"
+      "evidence-manifest-sha256": "bc1fc53cf7af859351e81af0be9358cca19d1acbdd94bbfda4ebb1e5ab466bd1"
     },
     {
       "id": "KSI-MLA-RVL",
@@ -400,7 +400,7 @@
         "total": 8,
         "passing": 8
       },
-      "evidence-manifest-sha256": "7195430ba7f99b63aa3f71b1f29e032978c05c95b047e9ff0a8c2df54e6acce6"
+      "evidence-manifest-sha256": "b4a1e4704d4f7dd5bf72c938f85e32846516f58de7befa95883cd70166ae4888"
     },
     {
       "id": "KSI-PIY-GIV",
@@ -414,7 +414,7 @@
         "total": 8,
         "passing": 8
       },
-      "evidence-manifest-sha256": "15bc276a73318487531f4b99563852d32bcc7b5d460f7ba62d87046cab573731"
+      "evidence-manifest-sha256": "013dd3cff9ec225fe54e11fb9c039af5715ef135816ce945805a1d88c6504401"
     },
     {
       "id": "KSI-PIY-RES",
@@ -428,7 +428,7 @@
         "total": 6,
         "passing": 6
       },
-      "evidence-manifest-sha256": "c1d6793c583da53455aa187d618c38b483860d388bfb891c3ff155b2ae78f09d"
+      "evidence-manifest-sha256": "cb1dfb57dfc7d006470a7d7de02dc6b2fd68b1c7242b9cc70cdfa8f181c32080"
     },
     {
       "id": "KSI-PIY-RIS",
@@ -442,7 +442,7 @@
         "total": 9,
         "passing": 9
       },
-      "evidence-manifest-sha256": "b65147c57f1ddd1bd44b3e08a082753730dc0ab294e6938142688cf31beee8e5"
+      "evidence-manifest-sha256": "53f5e301ea07c53acf6d3c4b5195df782cf3f8d1046ee3cbf718d70635b187c3"
     },
     {
       "id": "KSI-PIY-RSD",
@@ -456,7 +456,7 @@
         "total": 11,
         "passing": 11
       },
-      "evidence-manifest-sha256": "27b4d3d1a3fb71b8784394cbd94e9f9b6eecfc7a7d021b93b2e5d5d3387810fa"
+      "evidence-manifest-sha256": "7d4933a4666a62b86fbc16b67086850e4da0f20526a78e191a9345e9e389a99d"
     },
     {
       "id": "KSI-PIY-RVD",
@@ -470,7 +470,7 @@
         "total": 5,
         "passing": 5
       },
-      "evidence-manifest-sha256": "2c9b87f10d2211868402f832850d2acbe94c0066cb2371705062fab19c6c078e"
+      "evidence-manifest-sha256": "3c63669ae2e5151d35b05835175a9a29450bcd771d8ab507043fd806da5790ed"
     },
     {
       "id": "KSI-RPL-ABO",
@@ -484,7 +484,7 @@
         "total": 10,
         "passing": 10
       },
-      "evidence-manifest-sha256": "9856dc19fd8b9404f72338c2a48fae719b734676700d1f24affb8dd9546fe087"
+      "evidence-manifest-sha256": "db25aba7326706377a2700773ce1657dd8fbbeb55859bcc5c704b1c3913b211f"
     },
     {
       "id": "KSI-RPL-ARP",
@@ -498,7 +498,7 @@
         "total": 6,
         "passing": 6
       },
-      "evidence-manifest-sha256": "e945fa8a31f6d6a1e1b26cbb929d947f307ce2f42f1daec04ccfc69e5cd0a16e"
+      "evidence-manifest-sha256": "ecade6a1aa3e1f0a723b0218405ee5fa1f5d4b9ded410bcd7b2d47501c27881c"
     },
     {
       "id": "KSI-RPL-RRO",
@@ -512,7 +512,7 @@
         "total": 6,
         "passing": 6
       },
-      "evidence-manifest-sha256": "dd2a4e9cea6b1a692019db542828f494cf24e08f9faed06b62ed9579b3411a6a"
+      "evidence-manifest-sha256": "6bed33f2bd2fa4d60ba520ea02228010c386b15b6e487af98ae283970d9456ca"
     },
     {
       "id": "KSI-RPL-TRC",
@@ -526,7 +526,7 @@
         "total": 6,
         "passing": 6
       },
-      "evidence-manifest-sha256": "fdf57cbe75d9959787e2da9bf36292fba16c5fd4c42d7a0391ffcaa57b7a8253"
+      "evidence-manifest-sha256": "c508bc5e32418cb3ea951f5de2fc780a02948eb6457c6a818c89435d096b2093"
     },
     {
       "id": "KSI-SCR-MIT",
@@ -540,7 +540,7 @@
         "total": 5,
         "passing": 5
       },
-      "evidence-manifest-sha256": "e7f94e94751e6bcd86552cb185bfa604b30193efe93a50b1c6a3d5a1263da8b2"
+      "evidence-manifest-sha256": "e14997c563df36b7b17bace45cf401894c238d5af399e2eecdc0e83096be2d18"
     },
     {
       "id": "KSI-SCR-MON",
@@ -554,7 +554,7 @@
         "total": 3,
         "passing": 3
       },
-      "evidence-manifest-sha256": "8454e73ff0b83c248c05ba371c518bb6e54f26fae005deb64cb6526989f4e8c4"
+      "evidence-manifest-sha256": "25dc638b8918fda9b27088d97890de1c443af7da3cbeaadd3ceb3eb4a6cbc1cd"
     },
     {
       "id": "KSI-SVC-ACM",
@@ -568,7 +568,7 @@
         "total": 21,
         "passing": 21
       },
-      "evidence-manifest-sha256": "699e78485a14a61b38802547b56dde3bd6ce91e1d832419f33d4d27e934ef280"
+      "evidence-manifest-sha256": "13ba086a696945a13720ea0f2e1ee3afcfe12a96f306873ee3d7fd94a92e06f5"
     },
     {
       "id": "KSI-SVC-ASM",
@@ -582,7 +582,7 @@
         "total": 6,
         "passing": 6
       },
-      "evidence-manifest-sha256": "9d54974802207774f9bf73daef28bf3c72914b638e531c6e702b2e677a8253e2"
+      "evidence-manifest-sha256": "f4db26cd0822762890e9f14f3fc2d7edc38f64f09c1271c28098f4464b585f5b"
     },
     {
       "id": "KSI-SVC-EIS",
@@ -596,7 +596,7 @@
         "total": 6,
         "passing": 6
       },
-      "evidence-manifest-sha256": "558fb1a3557df7e9bfcba5e98f92a01700ffb785512c8e7b4eae4a7e2a79704d"
+      "evidence-manifest-sha256": "8c7d447dbb2aadf7ba028f037fc1fa376240b2bc56ce6d45bf74d6ed97fbf6f2"
     },
     {
       "id": "KSI-SVC-PRR",
@@ -610,7 +610,7 @@
         "total": 6,
         "passing": 6
       },
-      "evidence-manifest-sha256": "1d34bc5e4fb4525a57d9b8c5cd1712a729631ef6b87a97557fdf340ba9c80d9b"
+      "evidence-manifest-sha256": "cea50225d73de57bb66322bd4c1dcfec170a6acd49ae4ba193cbade072a2e2d3"
     },
     {
       "id": "KSI-SVC-RUD",
@@ -624,7 +624,7 @@
         "total": 9,
         "passing": 9
       },
-      "evidence-manifest-sha256": "311fd8643bfbd46d091f89a970b6d0a7739b18da28aa1785d838533dfa8dfe11"
+      "evidence-manifest-sha256": "111566a4f4dcde2d5043073706dac4b067ff2dec071ceb8efe224670bd5b029b"
     },
     {
       "id": "KSI-SVC-SIN",
@@ -638,7 +638,7 @@
         "total": 4,
         "passing": 4
       },
-      "evidence-manifest-sha256": "1ce71b0fff7ba7e6bdddb00f8ac4b3596fe37d9d10294852432ef73632ac9688"
+      "evidence-manifest-sha256": "a6e832d5221c09bd24bd716a622e129e0d97ef05eea2aee60dbbcd7473618ecb"
     },
     {
       "id": "KSI-SVC-VCM",
@@ -652,7 +652,7 @@
         "total": 9,
         "passing": 9
       },
-      "evidence-manifest-sha256": "b157a3671d25f8ad93f77b0d5be2f0c2aa5edaed7dbbcf16e3e3d85d588e00aa"
+      "evidence-manifest-sha256": "0c926f00ebf8b79e4fcf59ccf751bd2e68821e8b6ca110a6a2374ec0157d23ae"
     },
     {
       "id": "KSI-SVC-VRI",
@@ -666,7 +666,7 @@
         "total": 6,
         "passing": 6
       },
-      "evidence-manifest-sha256": "07c763573f81c29dae047f68feb77db9f3fb6735fe262a30ac1e048b83a47c19"
+      "evidence-manifest-sha256": "2703862323d97716bbf95e676203c18be3f8093932177edd853b0e59f417a50c"
     }
   ]
 }
