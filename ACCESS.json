@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
   "fedRampPackageId": "FR2628650874",
-  "generatedAt": "2026-12-20T13:21:28.402854Z",
+  "generatedAt": "2026-12-21T13:22:24.370064Z",
   "historyWindowDays": 180,
   "workspaceRetentionDays": 365,
   "querySucceeded": true,
   "loggingOperational": true,
   "loggingFreshWithinHours": 48,
   "loggingFresh": true,
-  "latestAccessAt": "2026-12-20T13:20:32Z",
+  "latestAccessAt": "2026-12-21T13:21:27Z",
   "allCertificationDataChannelsLogged": true,
   "githubTrafficCaptureVerified": true,
   "githubTrafficCapture": {
     "expectedRepository": "patrick-tarly-co/trust-center",
     "maxAgeHours": 48,
     "repository": "patrick-tarly-co/trust-center",
-    "collectedAt": "2026-12-20T13:16:58.973219Z",
+    "collectedAt": "2026-12-21T13:17:48.158653Z",
     "trafficDataAvailable": true,
-    "ageHours": 0.07,
+    "ageHours": 0.08,
     "endpointStatus": {
       "traffic/views": 200,
       "traffic/clones": 200,
       "traffic/popular/paths": 200
     },
     "summary": {
-      "viewCount": 34,
+      "viewCount": 41,
       "viewUniques": 4,
-      "cloneCount": 1645,
-      "cloneUniques": 326
+      "cloneCount": 1712,
+      "cloneUniques": 341
     }
   },
   "publicChannelLoggingCoverage": [
@@ -59,8 +59,8 @@
   "denialNotificationControlImplemented": true,
   "denialNotificationControlExercised": false,
   "summary": {
-    "requestCount": 55086,
-    "daysWithRequests": 138,
+    "requestCount": 55315,
+    "daysWithRequests": 139,
     "activeAgencyAccessors": 0,
     "approvedAgencyRequests": 19,
     "deniedAgencyRequests": 0,
@@ -892,9 +892,15 @@
     },
     {
       "date": "2026-12-20",
-      "requestCount": 100,
-      "uniqueClientAddresses": 36,
-      "lastRequestAt": "2026-12-20T13:20:32Z"
+      "requestCount": 174,
+      "uniqueClientAddresses": 51,
+      "lastRequestAt": "2026-12-20T23:38:28Z"
+    },
+    {
+      "date": "2026-12-21",
+      "requestCount": 155,
+      "uniqueClientAddresses": 23,
+      "lastRequestAt": "2026-12-21T13:21:27Z"
     }
   ],
   "agencyAccessors": [],
