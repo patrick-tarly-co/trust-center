@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "fedRampPackageId": "FR2628650874",
-  "generatedAt": "2026-12-22T15:51:42.619735Z",
+  "generatedAt": "2026-12-23T17:21:38.743779Z",
   "historyWindowDays": 180,
   "workspaceRetentionDays": 365,
   "querySucceeded": true,
   "loggingOperational": true,
   "loggingFreshWithinHours": 48,
   "loggingFresh": true,
-  "latestAccessAt": "2026-12-22T15:50:45Z",
+  "latestAccessAt": "2026-12-23T17:20:39Z",
   "allCertificationDataChannelsLogged": true,
   "githubTrafficCaptureVerified": true,
   "githubTrafficCapture": {
     "expectedRepository": "patrick-tarly-co/trust-center",
     "maxAgeHours": 48,
     "repository": "patrick-tarly-co/trust-center",
-    "collectedAt": "2026-12-22T15:47:07.979252Z",
+    "collectedAt": "2026-12-23T17:17:05.517065Z",
     "trafficDataAvailable": true,
     "ageHours": 0.08,
     "endpointStatus": {
@@ -24,10 +24,10 @@
       "traffic/popular/paths": 200
     },
     "summary": {
-      "viewCount": 43,
-      "viewUniques": 4,
-      "cloneCount": 1688,
-      "cloneUniques": 333
+      "viewCount": 33,
+      "viewUniques": 3,
+      "cloneCount": 1707,
+      "cloneUniques": 338
     }
   },
   "publicChannelLoggingCoverage": [
@@ -59,8 +59,8 @@
   "denialNotificationControlImplemented": true,
   "denialNotificationControlExercised": false,
   "summary": {
-    "requestCount": 55685,
-    "daysWithRequests": 140,
+    "requestCount": 55957,
+    "daysWithRequests": 141,
     "activeAgencyAccessors": 0,
     "approvedAgencyRequests": 19,
     "deniedAgencyRequests": 0,
@@ -904,9 +904,15 @@
     },
     {
       "date": "2026-12-22",
-      "requestCount": 177,
-      "uniqueClientAddresses": 37,
-      "lastRequestAt": "2026-12-22T15:50:45Z"
+      "requestCount": 258,
+      "uniqueClientAddresses": 52,
+      "lastRequestAt": "2026-12-22T23:49:25Z"
+    },
+    {
+      "date": "2026-12-23",
+      "requestCount": 191,
+      "uniqueClientAddresses": 35,
+      "lastRequestAt": "2026-12-23T17:20:39Z"
     }
   ],
   "agencyAccessors": [],
