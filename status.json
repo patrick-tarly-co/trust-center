@@ -3,7 +3,7 @@
   "provider": "Pincus Technologies Inc",
   "service": "Tarly Cowork",
   "fedRampPackageId": "FR2628650874",
-  "generated_at": "2026-12-28T15:43:08.616675Z",
+  "generated_at": "2026-12-28T16:20:09.376958Z",
   "current_status": "operational",
   "services": [
     {
@@ -11,7 +11,7 @@
       "url": "https://gov.tarly.co/trust/",
       "operational": true,
       "http_status": 200,
-      "latency_ms": 67,
+      "latency_ms": 157,
       "content_check": "text-markers",
       "content_verified": true
     },
@@ -20,7 +20,7 @@
       "url": "https://gov.tarly.co/health",
       "operational": true,
       "http_status": 200,
-      "latency_ms": 209,
+      "latency_ms": 200,
       "content_check": "json-field",
       "content_verified": true
     }
@@ -786,7 +786,7 @@
     },
     {
       "fedRampPackageId": "FR2628650874",
-      "checked_at": "2026-12-28T15:43:08.616675Z",
+      "checked_at": "2026-12-28T16:20:09.376958Z",
       "status": "operational",
       "services": [
         {
@@ -794,7 +794,7 @@
           "url": "https://gov.tarly.co/trust/",
           "operational": true,
           "http_status": 200,
-          "latency_ms": 67,
+          "latency_ms": 157,
           "content_check": "text-markers",
           "content_verified": true
         },
@@ -803,12 +803,12 @@
           "url": "https://gov.tarly.co/health",
           "operational": true,
           "http_status": 200,
-          "latency_ms": 209,
+          "latency_ms": 200,
           "content_check": "json-field",
           "content_verified": true
         }
       ],
-      "sample_sha256": "a758978836f405699a0354be78746880ef8aa7acc846e5e0e1d50620090b275c"
+      "sample_sha256": "dfd96badb9ff8c07ef3421da660e8cb7055e97bc79b302670dc3af18d00a8a05"
     }
   ],
   "observation_basis": "Scheduled daily probes, with additional run-triggered observations. Each daily row is the latest retained point observation, not a claim of uninterrupted availability. Incidents include retained failed probes and documented outages between probes; approximate incident times are labelled with their evidence source.",
