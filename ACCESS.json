@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "fedRampPackageId": "FR2628650874",
-  "generatedAt": "2026-12-28T16:21:13.492198Z",
+  "generatedAt": "2026-12-29T13:22:58.006433Z",
   "historyWindowDays": 180,
   "workspaceRetentionDays": 365,
   "querySucceeded": true,
   "loggingOperational": true,
   "loggingFreshWithinHours": 48,
   "loggingFresh": true,
-  "latestAccessAt": "2026-12-28T16:20:12Z",
+  "latestAccessAt": "2026-12-29T13:21:52Z",
   "allCertificationDataChannelsLogged": true,
   "githubTrafficCaptureVerified": true,
   "githubTrafficCapture": {
     "expectedRepository": "patrick-tarly-co/trust-center",
     "maxAgeHours": 48,
     "repository": "patrick-tarly-co/trust-center",
-    "collectedAt": "2026-12-28T16:16:41.922897Z",
+    "collectedAt": "2026-12-29T13:18:12.559977Z",
     "trafficDataAvailable": true,
     "ageHours": 0.08,
     "endpointStatus": {
@@ -24,10 +24,10 @@
       "traffic/popular/paths": 200
     },
     "summary": {
-      "viewCount": 35,
+      "viewCount": 34,
       "viewUniques": 4,
-      "cloneCount": 989,
-      "cloneUniques": 327
+      "cloneCount": 976,
+      "cloneUniques": 321
     }
   },
   "publicChannelLoggingCoverage": [
@@ -59,8 +59,8 @@
   "denialNotificationControlImplemented": true,
   "denialNotificationControlExercised": false,
   "summary": {
-    "requestCount": 57150,
-    "daysWithRequests": 146,
+    "requestCount": 57272,
+    "daysWithRequests": 147,
     "activeAgencyAccessors": 0,
     "approvedAgencyRequests": 19,
     "deniedAgencyRequests": 0,
@@ -940,9 +940,15 @@
     },
     {
       "date": "2026-12-28",
-      "requestCount": 230,
-      "uniqueClientAddresses": 29,
-      "lastRequestAt": "2026-12-28T16:20:12Z"
+      "requestCount": 261,
+      "uniqueClientAddresses": 35,
+      "lastRequestAt": "2026-12-28T23:03:18Z"
+    },
+    {
+      "date": "2026-12-29",
+      "requestCount": 91,
+      "uniqueClientAddresses": 26,
+      "lastRequestAt": "2026-12-29T13:21:52Z"
     }
   ],
   "agencyAccessors": [],
